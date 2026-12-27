@@ -1,1 +1,2 @@
-This is my custom Valve Project Creator (VPC) with VS2022 and VS2019 support.
+## Custom VPC (Valve Project Creator)
+This is my small project with a custom VPC, which includes support for VS2022 and VS2019. This VPC was used in the [Swarm SDK](https://github.com/dreadcraftteam/Swarm-SDK.git) project.
